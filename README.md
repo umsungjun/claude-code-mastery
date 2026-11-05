@@ -4,10 +4,6 @@ Claude Code를 활용하여 만든 개발자 웹 이력서 프로젝트입니다
 
 프로젝트 기획부터 구현까지 모든 과정을 Claude Code와 함께 진행했습니다.
 
-## 미리보기
-
-🔗 [https://portfolio-with-claude-code.vercel.app](https://portfolio-with-claude-code.vercel.app)
-
 ## 기술 스택
 
 - HTML5, CSS3, JavaScript (ES6+)
